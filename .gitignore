@@ -1,0 +1,25 @@
+# Ignore model weights and logs
+outputs/
+checkpoints/
+*.pth
+*.pt
+__pycache__/
+*.pyc
+
+# Ignore local active environment file (commit .env.example instead)
+.env
+.DS_Store
+
+# Local uv virtual environment
+.venv/
+.pytest_cache/
+
+# Trained models and results downloaded from UCloud (kept locally, not in git)
+xbd_models/
+xbd_models_e30/
+
+# Editor / agent folders and screenshots
+.agents/
+.claude/
+.vscode/
+Screenshot*.png

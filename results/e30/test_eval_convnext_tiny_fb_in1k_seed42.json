@@ -1,0 +1,86 @@
+{
+  "backbone": "convnext_tiny.fb_in1k",
+  "checkpoint": "/work/Jobs/Coder/12489173/AI-Based-Post-Disaster-Infrastructure-Risk-Assessment/outputs_stage2_e30_seed42/checkpoints/best_convnext_tiny_fb_in1k.pth",
+  "split": "test",
+  "device_name": "NVIDIA B200 MIG 1g.23gb",
+  "cuda_version": "12.8",
+  "parameters_M": 39.990629,
+  "latency_ms": {
+    "1024x1024": {
+      "median_ms": 118.52678450304666,
+      "p25_ms": 118.45839674606395,
+      "p75_ms": 118.57614750078938,
+      "n_runs": 20,
+      "fps_pairs_per_sec": 8.43691157397673
+    },
+    "512x512": {
+      "median_ms": 33.73663549791672,
+      "p25_ms": 33.70601174901822,
+      "p75_ms": 33.77264849950734,
+      "n_runs": 30,
+      "fps_pairs_per_sec": 29.641367173728725
+    }
+  },
+  "metrics": {
+    "f1_localization": 0.8636822362849287,
+    "f1_damage_harmonic": 0.7309461927945297,
+    "f1_damage_macro_mean": 0.7578556963627275,
+    "xview2_style_composite": 0.7707670058416494,
+    "per_class_f1": {
+      "no_damage": 0.9176790926544852,
+      "minor_damage": 0.5490103246630383,
+      "major_damage": 0.7483007549851675,
+      "destroyed": 0.816432613148219
+    },
+    "gt_pixel_support": {
+      "no_damage": 43122043,
+      "minor_damage": 4667560,
+      "major_damage": 5443702,
+      "destroyed": 3010741
+    },
+    "confusion_matrix": [
+      [
+        911177648,
+        8239468,
+        721207,
+        790712,
+        451459
+      ],
+      [
+        3914887,
+        37753283,
+        958013,
+        460775,
+        35085
+      ],
+      [
+        745983,
+        1010555,
+        2287919,
+        601095,
+        22008
+      ],
+      [
+        589148,
+        302263,
+        409846,
+        4018454,
+        123991
+      ],
+      [
+        489669,
+        91780,
+        11365,
+        216185,
+        2201742
+      ]
+    ]
+  },
+  "ebpg_explainability": {
+    "mean_ebpg": 0.6674117967486382,
+    "mean_building_area": 0.10645542144775391,
+    "median_ratio": 12.189742236822537,
+    "tiles_above_chance": 20,
+    "n_tiles": 20
+  }
+}

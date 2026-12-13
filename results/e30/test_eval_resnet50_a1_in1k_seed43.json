@@ -1,0 +1,86 @@
+{
+  "backbone": "resnet50.a1_in1k",
+  "checkpoint": "/work/Jobs/Coder/12489173/AI-Based-Post-Disaster-Infrastructure-Risk-Assessment/outputs_stage2_e30_seed43/checkpoints/best_resnet50_a1_in1k.pth",
+  "split": "test",
+  "device_name": "NVIDIA B200 MIG 1g.23gb",
+  "cuda_version": "12.8",
+  "parameters_M": 36.294469,
+  "latency_ms": {
+    "1024x1024": {
+      "median_ms": 45.84056000021519,
+      "p25_ms": 45.82260325150855,
+      "p75_ms": 45.857011748012155,
+      "n_runs": 20,
+      "fps_pairs_per_sec": 21.81474222817753
+    },
+    "512x512": {
+      "median_ms": 13.320806498086313,
+      "p25_ms": 13.310997001099167,
+      "p75_ms": 13.339947247004602,
+      "n_runs": 30,
+      "fps_pairs_per_sec": 75.07052971182048
+    }
+  },
+  "metrics": {
+    "f1_localization": 0.8496797365374589,
+    "f1_damage_harmonic": 0.6927662554668119,
+    "f1_damage_macro_mean": 0.7305080294053794,
+    "xview2_style_composite": 0.739840299788006,
+    "per_class_f1": {
+      "no_damage": 0.9042030797576927,
+      "minor_damage": 0.4921580800673119,
+      "major_damage": 0.7065510022027444,
+      "destroyed": 0.8191199555937685
+    },
+    "gt_pixel_support": {
+      "no_damage": 43122043,
+      "minor_damage": 4667560,
+      "major_damage": 5443702,
+      "destroyed": 3010741
+    },
+    "confusion_matrix": [
+      [
+        909970503,
+        8823551,
+        1008277,
+        1046182,
+        531981
+      ],
+      [
+        4409903,
+        36567587,
+        1540239,
+        553402,
+        50912
+      ],
+      [
+        696158,
+        850771,
+        2192313,
+        901698,
+        26620
+      ],
+      [
+        663916,
+        279497,
+        499057,
+        3884557,
+        116675
+      ],
+      [
+        501669,
+        63673,
+        9810,
+        212470,
+        2223119
+      ]
+    ]
+  },
+  "ebpg_explainability": {
+    "mean_ebpg": 0.6045675031840801,
+    "mean_building_area": 0.10645542144775391,
+    "median_ratio": 11.452339861226404,
+    "tiles_above_chance": 20,
+    "n_tiles": 20
+  }
+}

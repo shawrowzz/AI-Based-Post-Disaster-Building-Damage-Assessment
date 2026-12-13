@@ -1,0 +1,86 @@
+{
+  "backbone": "resnet50.a1_in1k",
+  "checkpoint": "/work/Jobs/Coder/12489173/AI-Based-Post-Disaster-Infrastructure-Risk-Assessment/outputs_stage2_e30_seed44/checkpoints/best_resnet50_a1_in1k.pth",
+  "split": "test",
+  "device_name": "NVIDIA B200 MIG 1g.23gb",
+  "cuda_version": "12.8",
+  "parameters_M": 36.294469,
+  "latency_ms": {
+    "1024x1024": {
+      "median_ms": 45.73670650279382,
+      "p25_ms": 45.72490599821322,
+      "p75_ms": 45.75844625105674,
+      "n_runs": 20,
+      "fps_pairs_per_sec": 21.864276561735267
+    },
+    "512x512": {
+      "median_ms": 13.300980001076823,
+      "p25_ms": 13.294639751620707,
+      "p75_ms": 13.30629525364202,
+      "n_runs": 30,
+      "fps_pairs_per_sec": 75.18243016071311
+    }
+  },
+  "metrics": {
+    "f1_localization": 0.8493379103407713,
+    "f1_damage_harmonic": 0.6858854376457355,
+    "f1_damage_macro_mean": 0.7261068674056405,
+    "xview2_style_composite": 0.7349211794542463,
+    "per_class_f1": {
+      "no_damage": 0.9085821514614979,
+      "minor_damage": 0.48628986124861123,
+      "major_damage": 0.6816670050970279,
+      "destroyed": 0.8278884518154249
+    },
+    "gt_pixel_support": {
+      "no_damage": 43122043,
+      "minor_damage": 4667560,
+      "major_damage": 5443702,
+      "destroyed": 3010741
+    },
+    "confusion_matrix": [
+      [
+        910575181,
+        8883956,
+        646961,
+        661456,
+        612940
+      ],
+      [
+        4562845,
+        37265069,
+        682764,
+        559225,
+        52140
+      ],
+      [
+        816397,
+        1229702,
+        1896529,
+        704297,
+        20635
+      ],
+      [
+        895442,
+        341585,
+        543017,
+        3578565,
+        85093
+      ],
+      [
+        478236,
+        70659,
+        10124,
+        213663,
+        2238059
+      ]
+    ]
+  },
+  "ebpg_explainability": {
+    "mean_ebpg": 0.5658119469881058,
+    "mean_building_area": 0.10645542144775391,
+    "median_ratio": 9.91405968624457,
+    "tiles_above_chance": 20,
+    "n_tiles": 20
+  }
+}

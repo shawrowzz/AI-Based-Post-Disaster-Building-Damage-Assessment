@@ -1,0 +1,864 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "runs": {
+    "resnet50.a1_in1k|42": {
+      "metrics": {
+        "f1_localization": 0.8387250823281012,
+        "f1_damage_harmonic": 0.6005344636187717,
+        "f1_damage_macro_mean": 0.6674271893847789,
+        "xview2_style_composite": 0.6719916492315705
+      },
+      "per_class_f1": {
+        "no_damage": 0.9073754493184141,
+        "minor_damage": 0.4020784545633747,
+        "major_damage": 0.5396894530924544,
+        "destroyed": 0.8205654005648723
+      },
+      "latency_1024_ms": 45.6212429999141,
+      "latency_512_ms": 13.245856996945804,
+      "params_M": 36.294469,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 20,
+      "best_val_composite": 0.6735616742447178,
+      "mean_epoch_sec": 246.87108282616705
+    },
+    "resnet50.a1_in1k|43": {
+      "metrics": {
+        "f1_localization": 0.8496797365374589,
+        "f1_damage_harmonic": 0.6927662554668119,
+        "f1_damage_macro_mean": 0.7305080294053794,
+        "xview2_style_composite": 0.739840299788006
+      },
+      "per_class_f1": {
+        "no_damage": 0.9042030797576927,
+        "minor_damage": 0.4921580800673119,
+        "major_damage": 0.7065510022027444,
+        "destroyed": 0.8191199555937685
+      },
+      "latency_1024_ms": 45.84056000021519,
+      "latency_512_ms": 13.320806498086313,
+      "params_M": 36.294469,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 25,
+      "best_val_composite": 0.7512436202035719,
+      "mean_epoch_sec": 247.98491358460038
+    },
+    "resnet50.a1_in1k|44": {
+      "metrics": {
+        "f1_localization": 0.8493379103407713,
+        "f1_damage_harmonic": 0.6858854376457355,
+        "f1_damage_macro_mean": 0.7261068674056405,
+        "xview2_style_composite": 0.7349211794542463
+      },
+      "per_class_f1": {
+        "no_damage": 0.9085821514614979,
+        "minor_damage": 0.48628986124861123,
+        "major_damage": 0.6816670050970279,
+        "destroyed": 0.8278884518154249
+      },
+      "latency_1024_ms": 45.73670650279382,
+      "latency_512_ms": 13.300980001076823,
+      "params_M": 36.294469,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 25,
+      "best_val_composite": 0.7490867325591379,
+      "mean_epoch_sec": 246.15417178463272
+    },
+    "convnext_tiny.fb_in1k|42": {
+      "metrics": {
+        "f1_localization": 0.8636822362849287,
+        "f1_damage_harmonic": 0.7309461927945297,
+        "f1_damage_macro_mean": 0.7578556963627275,
+        "xview2_style_composite": 0.7707670058416494
+      },
+      "per_class_f1": {
+        "no_damage": 0.9176790926544852,
+        "minor_damage": 0.5490103246630383,
+        "major_damage": 0.7483007549851675,
+        "destroyed": 0.816432613148219
+      },
+      "latency_1024_ms": 118.52678450304666,
+      "latency_512_ms": 33.73663549791672,
+      "params_M": 39.990629,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 30,
+      "best_val_composite": 0.77329552703934,
+      "mean_epoch_sec": 307.01475446773304
+    },
+    "convnext_tiny.fb_in1k|43": {
+      "metrics": {
+        "f1_localization": 0.8605890865984824,
+        "f1_damage_harmonic": 0.7470557838253903,
+        "f1_damage_macro_mean": 0.769952394794001,
+        "xview2_style_composite": 0.7811157746573179
+      },
+      "per_class_f1": {
+        "no_damage": 0.9204738813983544,
+        "minor_damage": 0.5771178420157653,
+        "major_damage": 0.7491909984476599,
+        "destroyed": 0.8330268573142241
+      },
+      "latency_1024_ms": 118.08593899695552,
+      "latency_512_ms": 33.62471300351899,
+      "params_M": 39.990629,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 20,
+      "best_val_composite": 0.7818075028742544,
+      "mean_epoch_sec": 305.8110193080004
+    },
+    "convnext_tiny.fb_in1k|44": {
+      "metrics": {
+        "f1_localization": 0.8609622315151892,
+        "f1_damage_harmonic": 0.732317453671435,
+        "f1_damage_macro_mean": 0.7582184184392412,
+        "xview2_style_composite": 0.7709108870245612
+      },
+      "per_class_f1": {
+        "no_damage": 0.9175748049151766,
+        "minor_damage": 0.5550658801622425,
+        "major_damage": 0.7394582871128046,
+        "destroyed": 0.8207747015667414
+      },
+      "latency_1024_ms": 118.16183299742988,
+      "latency_512_ms": 33.648622997134225,
+      "params_M": 39.990629,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 20,
+      "best_val_composite": 0.7795134024854893,
+      "mean_epoch_sec": 306.6349485111658
+    },
+    "swin_tiny_patch4_window7_224|42": {
+      "metrics": {
+        "f1_localization": 0.8591450349014725,
+        "f1_damage_harmonic": 0.7141139378545722,
+        "f1_damage_macro_mean": 0.7475247555391116,
+        "xview2_style_composite": 0.7576232669686422
+      },
+      "per_class_f1": {
+        "no_damage": 0.9076614595945879,
+        "minor_damage": 0.5154933099146273,
+        "major_damage": 0.7425177013106113,
+        "destroyed": 0.8244265513366197
+      },
+      "latency_1024_ms": 138.83746250212425,
+      "latency_512_ms": 40.066552501230035,
+      "params_M": 39.689855,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 30,
+      "best_val_composite": 0.7743971188192388,
+      "mean_epoch_sec": 432.9084274789326
+    },
+    "swin_tiny_patch4_window7_224|43": {
+      "metrics": {
+        "f1_localization": 0.8581609558382544,
+        "f1_damage_harmonic": 0.7190506826921622,
+        "f1_damage_macro_mean": 0.7502760889741444,
+        "xview2_style_composite": 0.7607837646359898
+      },
+      "per_class_f1": {
+        "no_damage": 0.9125287239527544,
+        "minor_damage": 0.5260957849838116,
+        "major_damage": 0.7427940250111728,
+        "destroyed": 0.8196858219488391
+      },
+      "latency_1024_ms": 139.045639502001,
+      "latency_512_ms": 40.12873600004241,
+      "params_M": 39.689855,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 30,
+      "best_val_composite": 0.7746833458326097,
+      "mean_epoch_sec": 433.8881645415325
+    },
+    "swin_tiny_patch4_window7_224|44": {
+      "metrics": {
+        "f1_localization": 0.8591126642490681,
+        "f1_damage_harmonic": 0.7310104372358288,
+        "f1_damage_macro_mean": 0.7579023132261201,
+        "xview2_style_composite": 0.7694411053398006
+      },
+      "per_class_f1": {
+        "no_damage": 0.9127260546612612,
+        "minor_damage": 0.549100393959866,
+        "major_damage": 0.7438588171176834,
+        "destroyed": 0.82592398716567
+      },
+      "latency_1024_ms": 139.06257299822755,
+      "latency_512_ms": 40.1580890029436,
+      "params_M": 39.689855,
+      "device": "NVIDIA B200 MIG 1g.23gb",
+      "best_epoch": 30,
+      "best_val_composite": 0.7829830881943101,
+      "mean_epoch_sec": 433.78195504396473
+    }
+  },
+  "backbones": {
+    "resnet50.a1_in1k": {
+      "f1_localization": {
+        "mean": 0.8459142430687772,
+        "std": 0.006228341304363692,
+        "values": [
+          0.8387250823281012,
+          0.8496797365374589,
+          0.8493379103407713
+        ]
+      },
+      "f1_damage_harmonic": {
+        "mean": 0.6597287189104397,
+        "std": 0.05137904541856615,
+        "values": [
+          0.6005344636187717,
+          0.6927662554668119,
+          0.6858854376457355
+        ]
+      },
+      "f1_damage_macro_mean": {
+        "mean": 0.7080140287319329,
+        "std": 0.0352180522300816,
+        "values": [
+          0.6674271893847789,
+          0.7305080294053794,
+          0.7261068674056405
+        ]
+      },
+      "xview2_style_composite": {
+        "mean": 0.715584376157941,
+        "std": 0.03783244397170672,
+        "values": [
+          0.6719916492315705,
+          0.739840299788006,
+          0.7349211794542463
+        ]
+      },
+      "per_class_f1": {
+        "no_damage": [
+          0.9073754493184141,
+          0.9042030797576927,
+          0.9085821514614979
+        ],
+        "minor_damage": [
+          0.4020784545633747,
+          0.4921580800673119,
+          0.48628986124861123
+        ],
+        "major_damage": [
+          0.5396894530924544,
+          0.7065510022027444,
+          0.6816670050970279
+        ],
+        "destroyed": [
+          0.8205654005648723,
+          0.8191199555937685,
+          0.8278884518154249
+        ]
+      }
+    },
+    "convnext_tiny.fb_in1k": {
+      "f1_localization": {
+        "mean": 0.8617445181328668,
+        "std": 0.001688452845014826,
+        "values": [
+          0.8636822362849287,
+          0.8605890865984824,
+          0.8609622315151892
+        ]
+      },
+      "f1_damage_harmonic": {
+        "mean": 0.7367731434304515,
+        "std": 0.008931383387630987,
+        "values": [
+          0.7309461927945297,
+          0.7470557838253903,
+          0.732317453671435
+        ]
+      },
+      "f1_damage_macro_mean": {
+        "mean": 0.76200883653199,
+        "std": 0.00688171346560369,
+        "values": [
+          0.7578556963627275,
+          0.769952394794001,
+          0.7582184184392412
+        ]
+      },
+      "xview2_style_composite": {
+        "mean": 0.7742645558411761,
+        "std": 0.005933765659232728,
+        "values": [
+          0.7707670058416494,
+          0.7811157746573179,
+          0.7709108870245612
+        ]
+      },
+      "per_class_f1": {
+        "no_damage": [
+          0.9176790926544852,
+          0.9204738813983544,
+          0.9175748049151766
+        ],
+        "minor_damage": [
+          0.5490103246630383,
+          0.5771178420157653,
+          0.5550658801622425
+        ],
+        "major_damage": [
+          0.7483007549851675,
+          0.7491909984476599,
+          0.7394582871128046
+        ],
+        "destroyed": [
+          0.816432613148219,
+          0.8330268573142241,
+          0.8207747015667414
+        ]
+      }
+    },
+    "swin_tiny_patch4_window7_224": {
+      "f1_localization": {
+        "mean": 0.8588062183295984,
+        "std": 0.0005590480541383155,
+        "values": [
+          0.8591450349014725,
+          0.8581609558382544,
+          0.8591126642490681
+        ]
+      },
+      "f1_damage_harmonic": {
+        "mean": 0.7213916859275211,
+        "std": 0.008688103644994782,
+        "values": [
+          0.7141139378545722,
+          0.7190506826921622,
+          0.7310104372358288
+        ]
+      },
+      "f1_damage_macro_mean": {
+        "mean": 0.7519010525797921,
+        "std": 0.005376225992883574,
+        "values": [
+          0.7475247555391116,
+          0.7502760889741444,
+          0.7579023132261201
+        ]
+      },
+      "xview2_style_composite": {
+        "mean": 0.7626160456481442,
+        "std": 0.006118273140546422,
+        "values": [
+          0.7576232669686422,
+          0.7607837646359898,
+          0.7694411053398006
+        ]
+      },
+      "per_class_f1": {
+        "no_damage": [
+          0.9076614595945879,
+          0.9125287239527544,
+          0.9127260546612612
+        ],
+        "minor_damage": [
+          0.5154933099146273,
+          0.5260957849838116,
+          0.549100393959866
+        ],
+        "major_damage": [
+          0.7425177013106113,
+          0.7427940250111728,
+          0.7438588171176834
+        ],
+        "destroyed": [
+          0.8244265513366197,
+          0.8196858219488391,
+          0.82592398716567
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "resnet50.a1_in1k - convnext_tiny.fb_in1k": {
+      "mean": -0.058903345735582834,
+      "ci95": [
+        -0.07379077615488722,
+        -0.044885070987633856
+      ],
+      "p_a_gt_b": 0.0
+    },
+    "resnet50.a1_in1k - swin_tiny_patch4_window7_224": {
+      "mean": -0.047156079211762784,
+      "ci95": [
+        -0.06144706761758092,
+        -0.03367799482726662
+      ],
+      "p_a_gt_b": 0.0
+    },
+    "convnext_tiny.fb_in1k - swin_tiny_patch4_window7_224": {
+      "mean": 0.011747266523820044,
+      "ci95": [
+        0.004036496761067388,
+        0.019916222076640098
+      ],
+      "p_a_gt_b": 0.998
+    }
+  },
+  "minor_confusion": {
+    "resnet50.a1_in1k": [
+      16.9517977987071,
+      26.063117917427235,
+      41.03654443292284,
+      15.417655763039647,
+      0.5308840879031728
+    ],
+    "convnext_tiny.fb_in1k": [
+      15.053082695598272,
+      23.372775782921554,
+      51.34034341997389,
+      9.904875352432533,
+      0.32892274907374874
+    ],
+    "swin_tiny_patch4_window7_224": [
+      15.530719833631847,
+      20.38145554993758,
+      49.91763719516549,
+      13.830902370117723,
+      0.3392850511473518
+    ]
+  },
+  "per_event": {
+    "guatemala-volcano": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.5831449655296429,
+        "damage_f1_present": 0.9068448172354117,
+        "minor_f1": null,
+        "n_tiles": 5,
+        "classes_present": [
+          "no_damage"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.55462031709973,
+        "damage_f1_present": 0.9287125745743848,
+        "minor_f1": null,
+        "n_tiles": 5,
+        "classes_present": [
+          "no_damage"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.5439248878899245,
+        "damage_f1_present": 0.9179348903615011,
+        "minor_f1": null,
+        "n_tiles": 5,
+        "classes_present": [
+          "no_damage"
+        ]
+      }
+    },
+    "hurricane-florence": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8716972415621881,
+        "damage_f1_present": 0.6026544361346965,
+        "minor_f1": 0.06937979601260073,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.89697005264147,
+        "damage_f1_present": 0.6594967771007824,
+        "minor_f1": 0.21032541761136092,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8936993958495324,
+        "damage_f1_present": 0.6434868201908016,
+        "minor_f1": 0.16578630297156075,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      }
+    },
+    "hurricane-harvey": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8624614872213673,
+        "damage_f1_present": 0.4818179899853637,
+        "minor_f1": 0.30045335068253093,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.877977113219802,
+        "damage_f1_present": 0.5850442283867002,
+        "minor_f1": 0.4913463228436299,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8738765180785774,
+        "damage_f1_present": 0.5565155682395754,
+        "minor_f1": 0.4465994614814048,
+        "n_tiles": 108,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "hurricane-matthew": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.7484644135197586,
+        "damage_f1_present": 0.4569854654346826,
+        "minor_f1": 0.6965979972830972,
+        "n_tiles": 73,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.7673507068914684,
+        "damage_f1_present": 0.5219653988047633,
+        "minor_f1": 0.7811192274126072,
+        "n_tiles": 73,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.7665364951655483,
+        "damage_f1_present": 0.4812402509066982,
+        "minor_f1": 0.7629223149791802,
+        "n_tiles": 73,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "hurricane-michael": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8507819541017413,
+        "damage_f1_present": 0.5672451039340215,
+        "minor_f1": 0.48250104044192327,
+        "n_tiles": 98,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8631047690691424,
+        "damage_f1_present": 0.56364783910889,
+        "minor_f1": 0.5238872834522841,
+        "n_tiles": 98,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8601301163032717,
+        "damage_f1_present": 0.5617856065868144,
+        "minor_f1": 0.5008785682212776,
+        "n_tiles": 98,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "mexico-earthquake": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8180049350561095,
+        "damage_f1_present": 0.31595578952569964,
+        "minor_f1": 0.0,
+        "n_tiles": 38,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8317576323378804,
+        "damage_f1_present": 0.31541831382098023,
+        "minor_f1": 0.0,
+        "n_tiles": 38,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8306351030574871,
+        "damage_f1_present": 0.31604755809302926,
+        "minor_f1": 0.005438246769189786,
+        "n_tiles": 38,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage"
+        ]
+      }
+    },
+    "midwest-flooding": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.857522054852263,
+        "damage_f1_present": 0.3793667142032502,
+        "minor_f1": 0.0058386060531204174,
+        "n_tiles": 80,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8789924137063729,
+        "damage_f1_present": 0.38510722334156827,
+        "minor_f1": 0.04875511122556039,
+        "n_tiles": 80,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8723876155039254,
+        "damage_f1_present": 0.39690710105036864,
+        "minor_f1": 0.0,
+        "n_tiles": 80,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "palu-tsunami": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8636567365981506,
+        "damage_f1_present": 0.668810522337221,
+        "minor_f1": null,
+        "n_tiles": 42,
+        "classes_present": [
+          "no_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8815286021517951,
+        "damage_f1_present": 0.6958435305050603,
+        "minor_f1": null,
+        "n_tiles": 42,
+        "classes_present": [
+          "no_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.879521861460085,
+        "damage_f1_present": 0.7124032154788408,
+        "minor_f1": null,
+        "n_tiles": 42,
+        "classes_present": [
+          "no_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "santa-rosa-wildfire": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8645503355919968,
+        "damage_f1_present": 0.6276894527309689,
+        "minor_f1": 0.0,
+        "n_tiles": 74,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8785702819099391,
+        "damage_f1_present": 0.6349740473747923,
+        "minor_f1": 0.009406047076742415,
+        "n_tiles": 74,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8753694657328657,
+        "damage_f1_present": 0.644085215615443,
+        "minor_f1": 0.0469575191091253,
+        "n_tiles": 74,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "destroyed"
+        ]
+      }
+    },
+    "socal-fire": {
+      "resnet50.a1_in1k": {
+        "loc_f1": 0.8333617471175284,
+        "damage_f1_present": 0.4354573673733418,
+        "minor_f1": 0.0,
+        "n_tiles": 307,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "convnext_tiny.fb_in1k": {
+        "loc_f1": 0.8495652303913251,
+        "damage_f1_present": 0.4447133156814813,
+        "minor_f1": 0.0,
+        "n_tiles": 307,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      },
+      "swin_tiny_patch4_window7_224": {
+        "loc_f1": 0.8450766754512363,
+        "damage_f1_present": 0.4415434588441065,
+        "minor_f1": 0.02512203689572053,
+        "n_tiles": 307,
+        "classes_present": [
+          "no_damage",
+          "minor_damage",
+          "major_damage",
+          "destroyed"
+        ]
+      }
+    }
+  },
+  "gradcam": {
+    "resnet50.a1_in1k|head0": {
+      "n": 541.0,
+      "eg": 0.5797988426626574,
+      "area": 0.09837166791482245,
+      "ratio": 9.730125054781071,
+      "ep": 0.629156601395474,
+      "rho": 0.2846024892781275
+    },
+    "resnet50.a1_in1k|fuse16": {
+      "n": 541.0,
+      "eg": 0.3042043564364383,
+      "area": 0.09837166791482245,
+      "ratio": 3.2425893735891713,
+      "ep": 0.3309013885739554,
+      "rho": 0.003926380826674001
+    },
+    "resnet50.a1_in1k|fuse32": {
+      "n": 541.0,
+      "eg": 0.14360844528655425,
+      "area": 0.09837166791482245,
+      "ratio": 1.444138005904575,
+      "ep": 0.15703283272693092,
+      "rho": -0.025472259212784138
+    },
+    "convnext_tiny.fb_in1k|head0": {
+      "n": 541.0,
+      "eg": 0.6438147355277305,
+      "area": 0.09837166791482245,
+      "ratio": 11.024231456467712,
+      "ep": 0.6928262601452189,
+      "rho": 0.34860185570432406
+    },
+    "convnext_tiny.fb_in1k|fuse16": {
+      "n": 541.0,
+      "eg": 0.43630372655549055,
+      "area": 0.09837166791482245,
+      "ratio": 5.56297438970994,
+      "ep": 0.46986831453146033,
+      "rho": 0.02804215842528111
+    },
+    "convnext_tiny.fb_in1k|fuse32": {
+      "n": 541.0,
+      "eg": 0.16587756985837712,
+      "area": 0.09837166791482245,
+      "ratio": 1.6612997680533959,
+      "ep": 0.17911206356952092,
+      "rho": 0.02780794754622855
+    },
+    "swin_tiny_patch4_window7_224|head0": {
+      "n": 541.0,
+      "eg": 0.5944265079164094,
+      "area": 0.09837166791482245,
+      "ratio": 10.11268305521794,
+      "ep": 0.6403782617941141,
+      "rho": 0.2709127369219496
+    },
+    "swin_tiny_patch4_window7_224|fuse16": {
+      "n": 541.0,
+      "eg": 0.29378031333592836,
+      "area": 0.09837166791482245,
+      "ratio": 2.7570276119624553,
+      "ep": 0.3187880956181064,
+      "rho": 0.007625773115402134
+    },
+    "swin_tiny_patch4_window7_224|fuse32": {
+      "n": 541.0,
+      "eg": 0.10336590059509378,
+      "area": 0.09837166791482245,
+      "ratio": 1.0683825275394598,
+      "ep": 0.11230274249402045,
+      "rho": -0.06882372663433357
+    }
+  }
+}

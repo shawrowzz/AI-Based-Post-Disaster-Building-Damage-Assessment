@@ -1,0 +1,86 @@
+{
+  "backbone": "swin_tiny_patch4_window7_224",
+  "checkpoint": "/work/Jobs/Coder/12489173/AI-Based-Post-Disaster-Infrastructure-Risk-Assessment/outputs_stage2_e30_seed42/checkpoints/best_swin_tiny_patch4_window7_224.pth",
+  "split": "test",
+  "device_name": "NVIDIA B200 MIG 1g.23gb",
+  "cuda_version": "12.8",
+  "parameters_M": 39.689855,
+  "latency_ms": {
+    "1024x1024": {
+      "median_ms": 138.83746250212425,
+      "p25_ms": 138.82677225592488,
+      "p75_ms": 138.8463135008351,
+      "n_runs": 20,
+      "fps_pairs_per_sec": 7.202666931374518
+    },
+    "512x512": {
+      "median_ms": 40.066552501230035,
+      "p25_ms": 40.061232499283506,
+      "p75_ms": 40.07157499836467,
+      "n_runs": 30,
+      "fps_pairs_per_sec": 24.958473778578785
+    }
+  },
+  "metrics": {
+    "f1_localization": 0.8591450349014725,
+    "f1_damage_harmonic": 0.7141139378545722,
+    "f1_damage_macro_mean": 0.7475247555391116,
+    "xview2_style_composite": 0.7576232669686422,
+    "per_class_f1": {
+      "no_damage": 0.9076614595945879,
+      "minor_damage": 0.5154933099146273,
+      "major_damage": 0.7425177013106113,
+      "destroyed": 0.8244265513366197
+    },
+    "gt_pixel_support": {
+      "no_damage": 43122043,
+      "minor_damage": 4667560,
+      "major_damage": 5443702,
+      "destroyed": 3010741
+    },
+    "confusion_matrix": [
+      [
+        911141979,
+        7841824,
+        837401,
+        1062008,
+        497282
+      ],
+      [
+        4424925,
+        36994493,
+        1201058,
+        463398,
+        38169
+      ],
+      [
+        732407,
+        995091,
+        2187409,
+        733539,
+        19114
+      ],
+      [
+        559134,
+        320098,
+        418897,
+        4066504,
+        79069
+      ],
+      [
+        461477,
+        84335,
+        11739,
+        246142,
+        2207048
+      ]
+    ]
+  },
+  "ebpg_explainability": {
+    "mean_ebpg": 0.6307601809501648,
+    "mean_building_area": 0.10645542144775391,
+    "median_ratio": 10.725436322334694,
+    "tiles_above_chance": 20,
+    "n_tiles": 20
+  }
+}
